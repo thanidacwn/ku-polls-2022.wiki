@@ -1,23 +1,20 @@
 ## Background
 
-These polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas.
+These polls and surveys offer information for decision-making, event planning, and discovering people's preferences and viewpoints. 
 
-The most common poll/survey questions are multiple choice, where the poll taker selects from a list of choices. Some poll questions accept a free-form textual response.
+Multiple choice questions, where the respondent chooses from a list of options, are the most prevalent in polls and surveys. A free-form text response is permitted for some poll questions. 
 
-Google Forms is clumsy and has no automatic way to set a start and end date.
+Because there is no automatic way to establish a start and end date for Google Forms, it is awkward.
 
 ## Vision
 
-For the KU community who want to conduct surveys and polls within the community, our product is an easy to use web application that allows people to create or participate in polls and surveys, and view or modify one's choice any time during the polling period.
-
-1. Landing page shows a list of available poll questions
-2. Authenticated user can submit his choice on a poll. In this mock-up the user has not authenticated yet, so there is a "Please Login" link instead of "Submit Vote" button
+Our solution is an easy-to-use web application that enables members of the KU community who wish to conduct polls and surveys within the community to create them, participate in them, and view or edit their responses at any moment during the polling session.
 
 
 ## Main Features
 
-An authorized person can create poll or survey questions with multiple choices and a specified start and stop date (the polling period).
-Users can submit a response during the polling period.
+Multiple-choice poll or survey questions with a predetermined start and end date can be made by an authorized person (the polling period).
+During the polling session, participants may submit a response. 
 
-No responses or changes to response are allowed after a poll's end date.
-Poll questions are not visible before a poll's starting date.
+After a poll's closing date, neither responses nor revisions to responses are permitted. 
+Prior to a poll's start date, the poll's questions are not displayed.
