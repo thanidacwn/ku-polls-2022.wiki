@@ -62,5 +62,5 @@ Iteration | Milestone
 * Add your own technology & tools. You should update this during the project if you add/change your tools.
 
 ## Open Issues
-How to respond to Pull Requests on an individual project?
-Do we have time to add deployment to a cloud service?
+* How to respond to Pull Requests on an individual project?
+* Do we have time to add deployment to a cloud service?
