@@ -7,3 +7,5 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 ## Software Process
 
 ## Technology and Tools
+
+## Open Issues
