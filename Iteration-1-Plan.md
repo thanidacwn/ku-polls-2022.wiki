@@ -1,36 +1,18 @@
 ## Goal
-A working web app that displays poll questions, allows a visitor to select a poll question and choose from a list of responses. The application correctly displays the number of "votes" for each choice in the selected poll question. Results persist across restarts of the application.
+A functional web application that shows poll questions and gives users the option to select one from a list of options. The number of "votes" for each option in the chosen poll question is accurately displayed by the application. Results hold up even after an application restart.
 
 ## Features
-1. Display a page showing a list of current poll questions.
-2.Each poll question has a publication date (starting date) and the question is not shown before the starting date.
-3. Each poll question has a link to a page displaying the question and a list of choices. A visitor can select a choice and press a button to submit a vote. His vote is recorded.
-4. After voting, a visitor can see the total votes for each choice on a poll question.
-5. Poll questions and choices are saved to a database.
-6. Poll questions are created using the admin interface (no custom interface yet).
+1. Show a page with a list of the most recent poll questions. 
+2. A publishing date (or "beginning date") is assigned to each poll question, and the question is not displayed before that date. 
+3. Each poll question includes a link that takes the user to a page with the question and a list of options. A visitor can make a choice and then cast their vote by pressing a button. His choice is noted. 
+4. A visitor can view the total votes for each option on a poll question after casting their ballot. 
+5. A database is used to save poll questions and response options. 
+6. Using the admin interface, poll questions are made (no custom interface yet).
 
-## Tasks
-All tasks should be recorded on [Project Board for Iteration 1](https://github.com/ku-polls-example/ku-polls/projects/1).
-
-1. Create a task board on Github for this iteration, and enter tasks.
-2. Create a polls application with Question and Choice model classes (Tutorial part 2).
-3. Design the UI and navigation.
-    * home page (index) displays a list of poll questions with links to each question
-    * question detail page displays poll questions and list of choices with a way of selecting a choice
-    * results page displays vote totals for a particular question, with navigation links
-4. Implement the view for home page and start of question detail page (Tutorial part 3)
-5. Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
-6. Write Unit Tests (Tutorial part 5)
-    * test that question is not displayed before starting date (pub_date)
-    * test that question is displayed after the pub_date
-    * test that index page displays correctly even if no poll questions available
-    * test that "votes" are counted correctly - this is not in the tutorial
-7. Add CSS styling (Tutorial part 6)
-8. Add at least 2 interesting questions to the application, and delete the stupid "What's up?" question.
-    * No trivial or boring questions like "What's your favorite color?", "What is today?".
-
-
-## Evaluation Criteria
-
-## Retrospective Summary
+## Acceptance Criteria
+1. During voting time, the web application can show a list of open polls. 
+2. Voters may cast votes. 
+3. The navigation links are functional. 
+4. Every test case passes 
+5. Administrators can change poll choices and questions
 
