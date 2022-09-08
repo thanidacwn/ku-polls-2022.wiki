@@ -16,12 +16,12 @@ A functional web application that shows poll questions and gives users the optio
 4. Every test case passes 
 5. Administrators can change poll choices and questions
 
-## Retrospective
+# Retrospective
 
-# What went right?
+## What went right?
 Iteration 1 was successfully implemented with functional and any requirements.
 
-# What went wrong?
+## What went wrong?
 
-# What has been learned?
+## What has been learned?
 
