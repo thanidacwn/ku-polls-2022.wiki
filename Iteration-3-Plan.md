@@ -8,8 +8,6 @@ Add user authentication and the user can vote only 1 vote per poll.
 2. Users can modify their vote, and the new vote will take the place of the old one. 
 3. Throughout the voting period, users have the option to cast another ballot. 
 4. When a user chooses a poll that they have already voted in, his previous selection is displayed in the list of options. 
-Tasks
-See [Project Board for Iteration 3](https://github.com/thanidacwn/ku-polls/projects/3).
 
 ## Evaluation Criteria
 
