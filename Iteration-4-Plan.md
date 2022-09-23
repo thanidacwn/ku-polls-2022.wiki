@@ -1,8 +1,8 @@
-## Goal
+# Goal
 
 Produce an app that others can install and run.
 
-# Features
+## Features
 
 1. Create data fixtures for the users and polls data.
 2. Remove the database from git.
@@ -10,6 +10,6 @@ Produce an app that others can install and run.
 4. Add “How to Run” instructions that include using the virtual env.
 5. Code cleanup use flake8.
 
-#Tasks
+## Tasks
 
 All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/thanidacwn/projects/5/views/5)
